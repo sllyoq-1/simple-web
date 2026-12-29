@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f3ee" />
+    <meta name="description" content="一个轻松、实用的中文互动工具站。" />
+    <title>拾光 · 互动工具站</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="拾光首页">
+          <span class="brand-mark" aria-hidden="true">拾</span>
+          <span class="brand-name-wrap">
+            <strong class="brand-name">拾光</strong>
+            <small class="brand-caption">A LITTLE SPACE FOR YOU</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="主导航">
+          <a href="#tools">工具目录</a>
+          <a href="#daily">今日空间</a>
+          <a href="#about">关于本站</a>
+        </nav>
+
+        <a class="header-note" href="#daily">
+          <span class="status-dot"></span>
+          <span>给今天一点余地</span>
+        </a>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> 小工具 · 记录 · 发现</p>
+            <h1 id="hero-title">让今天，<br /><em>有一点进展。</em></h1>
+            <p class="hero-description">
+              不用一下子做很多。选一个小工具，给自己一个轻松开始的理由。
+            </p>
+
+            <label class="search-box" for="siteSearch">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input
+                id="siteSearch"
+                type="search"
+                autocomplete="off"
+                placeholder="找找看：任务、签到、心情、专注…"
+              />
+              <kbd>搜索</kbd>
+            </label>
+            <p class="search-hint" id="searchHint" aria-live="polite">输入关键词，快速找到一个入口。</p>
+          </div>
+
+          <aside class="hero-note" aria-label="今日小提醒">
+            <div class="note-topline">
+              <span class="note-label">TODAY'S NOTE</span>
+              <span class="sun-symbol" aria-hidden="true">✳</span>
+            </div>
+            <p class="note-date" id="todayDate">今天</p>
+            <p class="note-quote">“慢一点也没关系，<br />只要还在往前走。”</p>
+            <div class="note-divider"></div>
+            <p class="note-foot"><span>✦</span> 先完成一件五分钟的小事</p>
+          </aside>
+          <span class="hero-orbit orbit-one" aria-hidden="true"></span>
+          <span class="hero-orbit orbit-two" aria-hidden="true"></span>
+        </section>
+
+        <section class="intro-stats" aria-label="本站介绍">
+          <div><strong>04</strong><span>个轻量工具</span></div>
+          <div><strong>01</strong><span>次只做一件事</span></div>
+          <div><strong>∞</strong><span>种重新开始</span></div>
+          <p>不需要注册 · 进度保存在当前浏览器</p>
+        </section>
+
+        <section id="tools" class="tools-section section-block" aria-labelledby="tools-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">QUICK ACCESS</p>
+              <h2 id="tools-title">从这里开始</h2>
+            </div>
+            <span class="section-side-note" id="toolCount">4 个小工具</span>
+          </div>
+
+          <div class="tool-grid" id="toolGrid">
+            <a class="tool-card" href="#task-tool" data-search="任务 抽取 随机 目标 今天 做什么">
+              <span class="tool-card-icon icon-lime" aria-hidden="true">✳</span>
+              <span class="tool-card-copy">
+                <strong>抽一个小任务</strong>
+                <small>从轻松的小事开始</small>
+              </span>
+              <span class="tool-card-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="tool-card" href="#checkin-tool" data-search="签到 打卡 连续 天数 记录">
+              <span class="tool-card-icon icon-peach" aria-hidden="true">✦</span>
+              <span class="tool-card-copy">
+                <strong>每日签到</strong>
+                <small>记下今天来过</small>
+              </span>
+              <span class="tool-card-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="tool-card" href="#mood-tool" data-search="心情 情绪 感受 开心 平静 累">
+              <span class="tool-card-icon icon-blue" aria-hidden="true">☁</span>
+              <span class="tool-card-copy">
+                <strong>心情温度计</strong>
+                <small>用一个词照顾自己</small>
+              </span>
+              <span class="tool-card-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="tool-card" href="#focus-tool" data-search="专注 番茄钟 计时 倒计时 五分钟">
+              <span class="tool-card-icon icon-lavender" aria-hidden="true">◷</span>
+              <span class="tool-card-copy">
+                <strong>五分钟专注</strong>
+                <small>短短一段，不求完美</small>
+              </span>
+              <span class="tool-card-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p class="empty-search" id="emptySearch" hidden>没找到这个入口，试试更短的关键词。</p>
+        </section>
+
+        <section id="daily" class="daily-section section-block" aria-labelledby="daily-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR DAILY SPACE</p>
+              <h2 id="daily-title">今日空间</h2>
+            </div>
+            <span class="section-side-note">完成一点点，也值得记住</span>
+          </div>
+
+          <div class="widget-grid">
+            <article id="task-tool" class="widget task-widget">
+              <div class="widget-heading">
+                <div class="widget-icon icon-lime" aria-hidden="true">✳</div>
+                <div>
+                  <p class="widget-kicker">A SMALL START</p>
+                  <h3>抽一个小任务</h3>
+                </div>
+              </div>
+              <p class="widget-description">挑一个方向，我帮你把第一步变得简单一点。</p>
+
+              <div class="choice-row" role="group" aria-label="选择任务类型">
+                <button class="choice-chip is-selected" type="button" data-task-category="all">随便抽</button>
+                <button class="choice-chip" type="button" data-task-category="整理">整理</button>
+                <button class="choice-chip" type="button" data-task-category="放松">放松</button>
+                <button class="choice-chip" type="button" data-task-category="学习">学习</button>
+                <button class="choice-chip" type="button" data-task-category="创作">创作</button>
+              </div>
+
+              <div class="task-result" aria-live="polite">
+                <span class="result-tag" id="taskCategory">等你抽取</span>
+                <p id="taskText">做一件小事，让今天从这里开始。</p>
+              </div>
+              <div class="button-row">
+                <button class="button-primary" id="drawTaskButton" type="button">抽取一个任务 <span aria-hidden="true">→</span></button>
+                <button class="button-quiet" id="saveTaskButton" type="button" disabled>♡ 收藏</button>
+              </div>
+              <div class="saved-area" id="savedArea" hidden>
+                <div class="saved-heading"><span>我的任务清单</span><span id="savedCount">0</span></div>
+                <ul class="saved-list" id="savedTaskList"></ul>
+              </div>
+            </article>
+
+            <article id="checkin-tool" class="widget checkin-widget">
+              <div class="widget-heading">
+                <div class="widget-icon icon-peach" aria-hidden="true">✦</div>
+                <div>
+                  <p class="widget-kicker">SHOWED UP TODAY</p>
+                  <h3>每日签到</h3>
+                </div>
+              </div>
+              <div class="streak-number"><strong id="streakNumber">0</strong><span>天连续记录</span></div>
+              <div class="week-strip" id="weekStrip" aria-label="本周签到情况"></div>
+              <p class="checkin-status" id="checkinStatus" aria-live="polite">今天也可以从一个小小的签到开始。</p>
+              <button class="button-primary checkin-button" id="checkinButton" type="button">签到 +1 <span aria-hidden="true">✦</span></button>
+            </article>
+
+            <article id="mood-tool" class="widget mood-widget">
+              <div class="widget-heading">
+                <div class="widget-icon icon-blue" aria-hidden="true">☁</div>
+                <div>
+                  <p class="widget-kicker">A MOMENT WITH YOURSELF</p>
+                  <h3>心情温度计</h3>
+                </div>
+              </div>
+              <p class="widget-description">不用解释太多，选一个最接近此刻的感受。</p>
+              <div class="mood-options" role="group" aria-label="选择今天的心情">
+                <button type="button" class="mood-option" data-mood="轻松" aria-label="轻松"><span>☀</span><small>轻松</small></button>
+                <button type="button" class="mood-option" data-mood="还不错" aria-label="还不错"><span>☺</span><small>还不错</small></button>
+                <button type="button" class="mood-option" data-mood="普通" aria-label="普通"><span>☁</span><small>普通</small></button>
+                <button type="button" class="mood-option" data-mood="有点累" aria-label="有点累"><span>☂</span><small>有点累</small></button>
+              </div>
+              <p class="mood-status" id="moodStatus" aria-live="polite">今天的感受只记录在这台设备上。</p>
+            </article>
+
+            <article id="focus-tool" class="widget focus-widget">
+              <div class="widget-heading">
+                <div class="widget-icon icon-lavender" aria-hidden="true">◷</div>
+                <div>
+                  <p class="widget-kicker">FIVE MINUTES</p>
+                  <h3>五分钟专注</h3>
+                </div>
+              </div>
+              <p class="widget-description">选一个小目标，先专心五分钟。</p>
+              <div class="timer-face" id="timerFace" aria-live="off">05:00</div>
+              <div class="timer-track"><span id="timerProgress"></span></div>
+              <div class="button-row timer-controls">
+                <button class="button-primary" id="timerStartButton" type="button">开始专注</button>
+                <button class="button-quiet" id="timerResetButton" type="button">重置</button>
+              </div>
+              <p class="timer-status" id="timerStatus" aria-live="polite">准备好后，按下开始。</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="about" class="about-section">
+          <span class="about-star" aria-hidden="true">✳</span>
+          <div>
+            <p class="eyebrow">A NOTE TO SELF</p>
+            <h2>不用做得很大，<br />先让它开始。</h2>
+          </div>
+          <p class="about-copy">拾光是一个轻量的小站。你的签到和心情保存在当前浏览器里，不需要注册，也不会上传到服务器。</p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a class="footer-brand" href="#top">拾光 <span>· 互动工具站</span></a>
+        <p>愿你在自己的节奏里，慢慢向前。</p>
+        <a class="back-top" href="#top">回到顶部 ↑</a>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
